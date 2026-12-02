@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2500 2500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(8.713706,0,0,8.713706,-2519.551133,-3219.868961)">
+        <path d="M343.626,501.24L342.484,501.24C342.484,465.832 371.231,437.085 406.639,437.085L406.639,501.201L343.626,501.201L343.626,501.24Z" style="fill:none;stroke:url(#_Linear1);stroke-width:9.56px;"/>
+    </g>
+    <g transform="matrix(10.245367,0,0,10.13635,-2587.858141,-3866.169434)">
+        <rect x="406.049" y="549.629" width="80.781" height="42.253" style="fill:none;stroke:rgb(127,0,217);stroke-width:8.18px;"/>
+    </g>
+    <g transform="matrix(8.713706,0,0,8.713706,-1632.809251,-2858.197216)">
+        <path d="M343.626,571.629C334.583,574.196 325.039,575.571 315.177,575.571C257.719,575.571 211.07,528.922 211.07,471.464C211.07,414.006 257.719,367.357 315.177,367.357C372.635,367.357 419.284,414.006 419.284,471.464C419.284,481.795 417.776,491.777 414.967,501.201L343.626,501.201L343.626,571.629Z" style="fill:none;stroke:url(#_Linear2);stroke-width:19.13px;"/>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(157.866641,0,0,157.866641,219.637891,521.228277)"><stop offset="0" style="stop-color:rgb(178,89,255);stop-opacity:1"/><stop offset="0.64" style="stop-color:rgb(170,76,249);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(127,0,217);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(157.866641,0,0,157.866641,219.637891,521.228277)"><stop offset="0" style="stop-color:rgb(178,89,255);stop-opacity:1"/><stop offset="0.36" style="stop-color:rgb(135,13,223);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(127,0,217);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>
